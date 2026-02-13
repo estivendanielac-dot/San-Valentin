@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Ti 💖</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom right, #1a001f, #5e0b3d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+.contenedor {
+    padding: 30px;
+    max-width: 90%;
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 14px 25px;
+    font-size: 16px;
+    margin: 10px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#yesBtn {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background-color: #555;
+    color: white;
+}
+
+#mensajeFinal {
+    display: none;
+    margin-top: 25px;
+    font-size: 18px;
+    animation: fadeIn 2s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Música Vienna - Billy Joel -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/wccRif2DaGs?autoplay=1&loop=1&playlist=wccRif2DaGs"
+frameborder="0" allow="autoplay">
+</iframe>
+
+<div class="contenedor">
+    <h1>Hay momentos que merecen ser especiales…</h1>
+    <p>¿Quieres acompañarme este 14 de febrero? 🌹</p>
+
+    <button id="yesBtn">Sí 💖</button>
+    <button id="noBtn">No</button>
+
+    <div id="mensajeFinal">
+        🎬 Entonces es una cita.<br><br>
+        Sábado 14 de febrero<br>
+        8:10 p.m.<br>
+        <strong>Cumbres Borrascosas</strong><br><br>
+        Prometo que será una noche hermosa ✨
+    </div>
+</div>
+
+<script>
+let yesBtn = document.getElementById("yesBtn");
+let noBtn = document.getElementById("noBtn");
+let mensajeFinal = document.getElementById("mensajeFinal");
+
+let size = 1;
+
+noBtn.addEventListener("click", function() {
+    size += 0.4;
+    yesBtn.style.transform = "scale(" + size + ")";
+});
+
+yesBtn.addEventListener("click", function() {
+    mensajeFinal.style.display = "block";
+});
+</script>
+
+</body>
+</html>
